@@ -1,5 +1,9 @@
 # RevisitLedger
 
+**Interactive demo** · [Follow references between WARC files](https://loaff123.github.io/RevisitLedger/)
+
+**交互演示** · [追踪 WARC 文件之间的引用](https://loaff123.github.io/RevisitLedger/#zh)
+
 Before transferring a subset of local WARC files, find the other files needed by
 its revisit records. If A needs a payload in B, and another record in B needs C,
 RevisitLedger includes A, B and C and explains both dependencies.
